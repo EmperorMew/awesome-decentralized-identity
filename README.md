@@ -37,6 +37,7 @@
 - **[Microsoft ION](https://identity.foundation/ion/)** - A decentralized identity layer built on the Bitcoin blockchain, using the Sidetree protocol.
 - **[Sovrin Network](https://sovrin.org/)** - A public, permissioned blockchain network designed for self-sovereign identity.
 - **[Ceramic Network](https://ceramic.network/)** - A decentralized network for creating and managing identity data using DIDs.
+- **[Voidly Agent Relay](https://github.com/voidly-ai)** - A `did:voidly:` method for self-certifying agent identity derived from Ed25519 public keys (no central authority), used in the `@voidly/agent-sdk` for end-to-end encrypted agent-to-agent messaging.
 
 ## Standards and Specifications
 
